@@ -1,12 +1,18 @@
-# Diagnostico Defensivo de Rede Wi-Fi e LAN no Termux
+# Diagnostico-rede-termux
 
-Scripts em Python para diagnostico defensivo de Wi-Fi e LAN no Termux com historico em historico_lab.jsonl e alertas de mudanca.
+Ferramentas em Python e Bash no Termux para monitorar a LAN, consolidar relatorios e registrar historico de rede.
 
-## Parametros CLI
-- scanner_wifi_lab.py [--saida relatorio_wifi.json]
-- diagnostico_lan.py [--alvo-externo 1.1.1.1] [--pings 2] [--saida relatorio_lan.json]
-- relatorio_consolidado.py [--wifi relatorio_wifi.json] [--lan relatorio_lan.json] [--saida-json relatorio_consolidado.json] [--saida-csv relatorio_consolidado.csv]
+## Arquivos principais
 
-## Alertas
-- LAN: mudanca de gateway, novos hosts ou hosts ausentes.
-- Wi-Fi: variacao de sinal >= 10.
+* diagnostico_lan.py: verifica gateway, hosts ativos, latencia, perda de pacotes e alertas de novos hosts.
+* relatorio_consolidado.py: gera JSON e CSV consolidados e anexa registros em historico_rede.csv.
+* rodar_ciclo.sh: executa o ciclo em loop com termux-wake-lock, rotacao de log e resumo de alertas.
+* lab_utils.py: funcoes auxiliares de data/hora e utilitarios do laboratorio.
+
+## Como rodar
+
+Execucao unica:
+bash rodar_ciclo.sh 0
+
+Em loop a cada 10 segundos:
+nohup bash rodar_ciclo.sh 10 >/dev/null 2>&1 &
