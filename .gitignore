@@ -1,0 +1,7 @@
+.bash_history
+.git-credentials
+__pycache__/
+*.py[cod]
+relatorio_wifi.json
+relatorio_wifi.csv
+relatorio_consolidado.json
