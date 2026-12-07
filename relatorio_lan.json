@@ -1,0 +1,22 @@
+{
+  "gerado_em": "2026-12-07T01:29:52.402367+00:00",
+  "dados": {
+    "gateway": null,
+    "hosts_ativos": [],
+    "latencia_media_ms": 34.49,
+    "perda_pct_media": 0.0,
+    "testes_ping": [
+      {
+        "alvo": "1.1.1.1",
+        "alcancavel": true,
+        "perda_pct": 0,
+        "latencia_media_ms": 34.488,
+        "erro": null
+      }
+    ]
+  },
+  "comparacao": {
+    "primeira_execucao": false,
+    "alertas": []
+  }
+}

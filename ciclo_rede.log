@@ -1,0 +1,18 @@
+=== 2026-12-07T01:23:01Z ===
+python3: can't open file '/data/data/com.termux/files/home/lab-rede/scanner_wifi_lab.py': [Errno 2] No such file or directory
+[OK] LAN gw=None lat=40.62ms perda=0.0% alertas=0
+[OK] Consolidado gerado
+=== 2026-12-07T01:26:46Z ===
+python3: can't open file '/data/data/com.termux/files/home/lab-rede/scanner_wifi_lab.py': [Errno 2] No such file or directory
+[STATUS] python3=2
+[OK] LAN gw=None lat=44.47ms perda=0.0% alertas=0
+[STATUS] python3=0
+[OK] Consolidado gerado
+[STATUS] python3=0
+=== 2026-12-07T01:29:50Z ===
+python3: can't open file '/data/data/com.termux/files/home/lab-rede/scanner_wifi_lab.py': [Errno 2] No such file or directory
+[STATUS] python3=2
+[OK] LAN gw=None hosts=0 lat=34.49ms perda=0.0% alertas=0
+[STATUS] python3=0
+[OK] Consolidado gerado alertas=0
+[STATUS] python3=0
